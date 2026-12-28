@@ -1,6 +1,6 @@
 # NaviGuía
 
-Prototipo académico de una aplicación web orientada a facilitar el acompañamiento y la movilidad de personas con discapacidad visual en Cali. El proyecto explora flujos de registro para distintos perfiles y herramientas de accesibilidad.
+Prototipo académico de una aplicación web orientada a facilitar el acompañamiento y la movilidad de personas con discapacidad visual. El proyecto explora flujos de registro para distintos perfiles y herramientas de accesibilidad.
 
 ![Página de inicio de NaviGuía](Frontend/public/NaviGuiaHome.jpeg)
 
@@ -12,7 +12,7 @@ Prototipo académico de una aplicación web orientada a facilitar el acompañami
 - Interfaz con modo oscuro y algunas interacciones de voz en el flujo de registro para personas con discapacidad visual. Las funciones de voz dependen del navegador y de los permisos del micrófono.
 - Mapa de Cali e información enlazada sobre estaciones y horarios del MIO.
 
-> **Estado:** proyecto académico/prototipo. No está preparado para producción ni para almacenar información personal o documentos reales.
+> **Estado:** NaviGuía es un prototipo académico desarrollado como parte de una iniciativa de soluciones de accesibilidad e inclusión para personas con discapacidad.
 
 ## Tecnologías
 
@@ -61,12 +61,6 @@ Backend/   API, rutas, controladores, modelos y conexión a MongoDB
 Frontend/  Aplicación React, componentes, formularios y estilos
 ```
 
-## Antes de publicar
+## Antes de iniciar
 
-No subas archivos `.env`, credenciales, datos personales ni documentos cargados durante pruebas. Instala las dependencias con `npm install`; no es necesario incluir las carpetas `node_modules`.
-
-En este repositorio, `node_modules` ya está incluido en el seguimiento de Git. Agregarlo a `.gitignore` no basta para quitar archivos que ya están versionados. Antes de publicar, agrega `node_modules/` a `.gitignore` y quita esas carpetas del índice sin borrar tus copias locales:
-
-```bash
-git rm -r --cached Backend/node_modules Frontend/node_modules
-```
+Instala las dependencias con `npm install`
